@@ -1,3 +1,6 @@
 [submodule "submissions/waqqir-humaid-al-qais"]
 	path = submissions/waqqir-humaid-al-qais
 	url = https://github.com/Wqworld/MobileDev.git
+[submodule "submissions/gusti-aditya-muzaky"]
+	path = submissions/gusti-aditya-muzaky
+	url = https://github.com/Gustyx-Power/MobileDev.git
